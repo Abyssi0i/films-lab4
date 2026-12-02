@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Американские фильмы 2010–2020</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="mx-auto max-w-[1200px] p-2 font-serif">
+
+  <header class="flex flex-wrap items-center gap-2 rounded border border-gray-300 p-1.5">
+    <input id="menu" type="checkbox" class="peer sr-only">
+    <span class="font-bold md:hidden">Фильмы 2010–2020</span>
+    <label for="menu" class="ml-auto cursor-pointer rounded bg-blue-500 px-3 py-1 text-xl text-white md:hidden">☰</label>
+    <div class="hidden w-full flex-col gap-2 peer-checked:flex md:flex md:w-auto md:flex-1 md:flex-row md:items-center">
+      <nav class="flex flex-col gap-2.5 md:flex-1 md:flex-row md:justify-center">
+        <a class="rounded bg-blue-500 px-4 py-2 text-white" href="index.html">Главная</a>
+        <a class="px-4 py-2 text-blue-500" href="https://abyssi0i.github.io/films-site/table.html">Фильмы</a>
+        <a class="px-4 py-2 text-blue-500" href="https://abyssi0i.github.io/films-site/film.html">«Начало»</a>
+        <a class="px-4 py-2 text-blue-500" href="#footer">Контакты</a>
+      </nav>
+      <form class="flex gap-1" action="#">
+        <input class="min-w-0 flex-1 rounded border border-gray-300 px-2 py-1" type="search" name="q" placeholder="Найти" aria-label="Поиск по сайту">
+        <button class="rounded bg-blue-500 px-2 py-1 text-white" type="submit">Поиск</button>
+      </form>
+    </div>
+  </header>
+
+  <div class="my-2.5 grid auto-rows-[200px] grid-cols-1 gap-1.5 sm:grid-cols-3 sm:auto-rows-[120px]">
+    <img class="h-full w-full object-cover sm:row-span-2" src="images/inception-big.jpg" alt="Начало (2010)">
+    <img class="h-full w-full object-cover sm:col-span-2" src="images/interstellar.jpg" alt="Интерстеллар (2014)">
+    <img class="h-full w-full object-cover" src="images/joker.jpg" alt="Джокер (2019)">
+    <img class="h-full w-full object-cover" src="images/lalaland.jpg" alt="Ла-Ла Ленд (2016)">
+  </div>
+
+  <div class="grid grid-cols-1 gap-4 lg:grid-cols-[3fr_1fr]">
+    <main>
+      <div class="grid grid-cols-2 gap-y-4 text-center sm:grid-cols-3 lg:grid-cols-5">
+        <div>
+          <img class="mx-auto h-20 w-20 rounded-full object-cover" src="images/inception-big.jpg" alt="Начало">
+          <h3 class="font-bold">Начало</h3>
+          <p>Нолан, 2010 <a class="text-blue-500 underline" href="https://abyssi0i.github.io/films-site/film.html">...</a></p>
+        </div>
+        <div>
+          <img class="mx-auto h-20 w-20 rounded-full object-cover" src="images/interstellar.jpg" alt="Интерстеллар">
+          <h3 class="font-bold">Интерстеллар</h3>
+          <p>Нолан, 2014 <a class="text-blue-500 underline" href="https://abyssi0i.github.io/films-site/table.html">...</a></p>
+        </div>
+        <div>
+          <img class="mx-auto h-20 w-20 rounded-full object-cover" src="images/lalaland.jpg" alt="Ла-Ла Ленд">
+          <h3 class="font-bold">Ла-Ла Ленд</h3>
+          <p>Шазелл, 2016 <a class="text-blue-500 underline" href="https://abyssi0i.github.io/films-site/table.html">...</a></p>
+        </div>
+        <div>
+          <img class="mx-auto h-20 w-20 rounded-full object-cover" src="images/joker.jpg" alt="Джокер">
+          <h3 class="font-bold">Джокер</h3>
+          <p>Филлипс, 2019 <a class="text-blue-500 underline" href="https://abyssi0i.github.io/films-site/table.html">...</a></p>
+        </div>
+        <div>
+          <img class="mx-auto h-20 w-20 rounded-full object-cover" src="images/endgame.jpg" alt="Мстители: Финал">
+          <h3 class="font-bold">Мстители: Финал</h3>
+          <p>Руссо, 2019 <a class="text-blue-500 underline" href="https://abyssi0i.github.io/films-site/table.html">...</a></p>
+        </div>
+      </div>
+
+      <h2 class="my-5 text-center text-2xl font-bold">Начало, 2010</h2>
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-[1fr_2fr_1fr]">
+        <p>Научно-фантастический триллер Кристофера Нолана о воре, который проникает в сны людей и похищает их секреты. Главную роль исполнил Леонардо Ди Каприо, в фильме также снялись Джозеф Гордон-Левитт, Эллиот Пейдж и Том Харди. Работа над сценарием заняла у режиссёра почти десять лет.</p>
+        <img class="h-full w-full object-cover" src="images/inception-big.jpg" alt="Постер фильма «Начало»">
+        <div>
+          <p class="mb-3">Бюджет картины составил около 160 млн долларов, а мировые сборы — около 837 млн. Фильм получил четыре премии «Оскар»: за операторскую работу, звук, монтаж звука и визуальные эффекты. Вращающийся коридор построили в натуральную величину, без компьютерной графики.</p>
+          <a class="rounded bg-blue-500 px-2 py-0.5 text-white" href="https://abyssi0i.github.io/films-site/film.html">Подробнее»</a>
+        </div>
+      </div>
+    </main>
+
+    <aside class="lg:border-l lg:border-gray-600 lg:pl-2.5">
+      <div class="mb-5 grid grid-cols-2 gap-4">
+        <div>
+          <h3 class="mb-2 text-right text-lg font-bold">Кристофер Нолан</h3>
+          <p class="mb-3">За десятилетие снял «Начало», «Интерстеллар», «Дюнкерк» и «Довод». Его фильмы собрали в мировом прокате несколько миллиардов долларов.</p>
+          <a class="rounded bg-blue-500 px-2 py-0.5 text-white" href="https://abyssi0i.github.io/films-site/film.html">Подробнее»</a>
+        </div>
+        <img class="h-full w-full object-cover" src="images/interstellar.jpg" alt="Кадр из фильма «Интерстеллар»">
+      </div>
+      <div class="mb-5 grid grid-cols-2 gap-4">
+        <div>
+          <h3 class="mb-2 text-right text-lg font-bold">Дэмьен Шазелл</h3>
+          <p class="mb-3">Получил «Оскар» за режиссуру «Ла-Ла Ленда» в 32 года и стал самым молодым лауреатом этой премии в истории.</p>
+          <a class="rounded bg-blue-500 px-2 py-0.5 text-white" href="https://abyssi0i.github.io/films-site/table.html">Подробнее»</a>
+        </div>
+        <img class="h-full w-full object-cover" src="images/lalaland-block.jpg" alt="Кадр из фильма «Ла-Ла Ленд»">
+      </div>
+    </aside>
+  </div>
+
+  <footer id="footer" class="mt-4 border-t border-gray-300 py-3 text-center">
+    <p>© 2026 · Фаленчи М., группа Б9124-09.03.04(6)</p>
+  </footer>
+
+</body>
+</html>
